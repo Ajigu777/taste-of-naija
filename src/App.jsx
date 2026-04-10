@@ -41,7 +41,9 @@ function App() {
   return (
     <div className="min-h-screen bg-[#fbf7f2]">
       <Navbar currentPage={currentPage} onPageChange={setCurrentPage} />
-      {renderPage()}
+      <main className="pt-20">
+        {renderPage()}
+      </main>
       <Footer />
     </div>
   )
